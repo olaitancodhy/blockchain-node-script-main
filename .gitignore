@@ -1,0 +1,5 @@
+node_modules
+.env
+validator0.account_info
+config.json
+listen.py
